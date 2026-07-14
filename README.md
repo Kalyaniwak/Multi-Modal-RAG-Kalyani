@@ -91,7 +91,7 @@ The architecture illustrates how the Multi-Modal RAG System processes and answer
 
 ```bash
 # 1. Clone the repository
-git clone https://github.com/kaushik-yadav/Multi-Modal-RAG.git
+git clone https://github.com/kalyaniwak/Multi-Modal-RAG.git
 cd Multi-Modal-RAG
 
 # 2. Create a virtual environment
